@@ -67,3 +67,21 @@ Outputs:
 ![Lab 7 JSON Converter output 4](./lab7/output4.png)
 
 ![Lab 7 JSON Converter output 5](./lab7/output5.png)
+
+# Lab 8 – React Issue Tracker
+
+Outputs:
+
+![Lab 8 React Issue Tracker output](./lab8/2026-12-07_08-12-27.png)
+
+# Lab 9 – jQuery Append and Animation
+
+Outputs:
+
+![Lab 9 jQuery output](./lab9/2026-12-07_08-05-47.png)
+
+# Lab 10 – AJAX Methods
+
+Outputs:
+
+![Lab 10 AJAX Methods output](./labX/2026-12-07_08-13-50.png)
