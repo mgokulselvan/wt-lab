@@ -85,3 +85,27 @@ Outputs:
 Outputs:
 
 ![Lab 10 AJAX Methods output](./labX/2026-12-07_08-13-50.png)
+
+# Assignment – Personal Portfolio
+
+Outputs:
+
+![Portfolio Home page](./assignments/resume/output-home.png)
+
+![Portfolio Resume page](./assignments/resume/output-resume.png)
+
+![Portfolio Biodata page](./assignments/resume/output-biodata.png)
+
+![Portfolio Projects page](./assignments/resume/output-projects.png)
+
+# Assignment – Club Registration Form
+
+Outputs:
+
+![Registration form](./assignments/form/output-form.png)
+
+![Registration form validation errors](./assignments/form/output-errors.png)
+
+![Registration form filled in](./assignments/form/output-filled.png)
+
+![Registration form profile view](./assignments/form/output-profile.png)
