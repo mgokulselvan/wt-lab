@@ -25,7 +25,7 @@ $s = $one ? ($docs[0] ?? null) : null;
 <body>
   <header>
     <a href="view.php">Tech Club</a>
-    <nav><a href="http://localhost:8080/">Register</a></nav>
+    <nav><a href="https://form.gokulselvan.cv/">Register</a></nav>
   </header>
   <main>
 <?php if ($one && $s): ?>
