@@ -1,10 +1,7 @@
 $(document).ready(function () {
   var $msg = $('#msg');
-  var $form = $('form');
 
-  function value(name) {
-    return ($('[name="' + name + '"]').val() || '').trim();
-  }
+  function value(name) { return ($('[name="' + name + '"]').val() || '').trim(); }
 
   function show(message, ok) { $msg.text(message).toggleClass('ok', ok); }
 
@@ -30,6 +27,7 @@ $(document).ready(function () {
     if (!$('input[name="interests[]"]:checked').length) errors.push('Choose at least one area of interest.');
     if (!$('input[name="experience"]:checked').length) errors.push('Choose your experience level.');
     if (github && !/^https?:\/\/\S+$/i.test(github)) errors.push('Enter a valid URL starting with http:// or https://.');
+
     if (!value('reason')) errors.push('Tell us why you want to join.');
 
     if (errors.length) {
@@ -40,9 +38,9 @@ $(document).ready(function () {
     $.ajax({
       url: 'save.php',
       type: 'POST',
-      data: $form.serialize(),
+      data: $('form').serialize(),
       dataType: 'json',
-      success: function () { $form.trigger('reset'); show('Submitted!', true); },
+      success: function () { $('form').trigger('reset'); show('Submitted!', true); },
       error: function (xhr) { show((xhr.responseJSON && xhr.responseJSON.error) || 'Could not save. Please try again.', false); }
     });
   });

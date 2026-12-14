@@ -1,21 +1,17 @@
 <?php
 header('Content-Type: application/json');
 
-function postField($key) {
-  return trim($_POST[$key] ?? '');
-}
-
 $submission = [
-  'name' => postField('name'),
-  'email' => postField('email'),
-  'phone' => postField('phone'),
-  'college' => postField('college'),
-  'usn' => postField('usn'),
-  'semester' => (int) postField('semester'),
-  'interests' => array_map('trim', $_POST['interests'] ?? []),
-  'experience' => postField('experience'),
-  'github' => postField('github'),
-  'reason' => postField('reason'),
+  'name' => $_POST['name'] ?? '',
+  'email' => $_POST['email'] ?? '',
+  'phone' => $_POST['phone'] ?? '',
+  'college' => $_POST['college'] ?? '',
+  'usn' => $_POST['usn'] ?? '',
+  'semester' => (int) ($_POST['semester'] ?? 0),
+  'interests' => $_POST['interests'] ?? [],
+  'experience' => $_POST['experience'] ?? '',
+  'github' => $_POST['github'] ?? '',
+  'reason' => $_POST['reason'] ?? [],
 ];
 
 foreach (['name', 'email', 'phone', 'college', 'usn', 'experience', 'reason'] as $requiredField) {
@@ -28,7 +24,6 @@ foreach (['name', 'email', 'phone', 'college', 'usn', 'experience', 'reason'] as
 
 try {
   require 'db.php';
-  // BulkWrite is the driver's write object; here it holds just one insert.
   $write = new MongoDB\Driver\BulkWrite();
   $write->insert($submission);
   $manager->executeBulkWrite($namespace, $write);
