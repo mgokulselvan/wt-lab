@@ -5,4 +5,17 @@ services:
     restart: unless-stopped
     ports:
       - "8080:80"
+    environment:
+      - MONGO_URI=mongodb://mongo:27017
+    depends_on:
+      - mongo
 
+  mongo:
+    image: mongo:7
+    container_name: mongo-server
+    restart: unless-stopped
+    volumes:
+      - mongo-data:/data/db
+
+volumes:
+  mongo-data:
